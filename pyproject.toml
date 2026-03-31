@@ -1,0 +1,11 @@
+[project]
+name = "ats-checker"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "django>=5.1",
+    "djangorestframework>=3.15",
+    "djangosdk[drf]==0.1.7",
+    "pypdf>=6.9.2",
+    "python-decouple>=3.8",
+]
